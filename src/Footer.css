@@ -1,0 +1,18 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(128, 0, 0, 0.95); /* maroon with slight transparency */
+  backdrop-filter: blur(8px);        /* glass effect */
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  z-index: 1000;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2); /* shadow upwards */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body {
+  padding-bottom: 70px; /* space for footer */
+}

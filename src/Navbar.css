@@ -1,0 +1,41 @@
+.navbar {
+  position: fixed;         /* Stays at the top */
+  top: 0;
+  left: 0;
+  width: 100%;             /* Full screen width */
+  height: 70px;            /* Fixed height for consistency */
+  background: var(--primary);
+  color: white;
+  padding: 0 2rem;         /* Side padding for spacing */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* subtle shadow */
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-links li a {
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: var(--secondary);
+}
+
+/* Push content down so it doesn’t hide behind navbar */
+body {
+  padding-top: 70px;
+}
