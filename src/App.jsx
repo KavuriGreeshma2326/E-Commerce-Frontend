@@ -1,17 +1,17 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Navbar from "./components/common/Navbar";
-import Footer from "./components/common/Footer";
-import HomePage from "./pages/HomePage";
-import NotFoundPage from "./pages/NotFoundPage";
-import LoginPage from "./components/auth/LoginPage";
-import SignupPage from "./components/auth/SignupPage";
-import Dashboard from "./Components/admin/Dashboard";
-import ProductList from "./components/products/ProductList";
-import AddProduct from "./components/products/AddProduct";
-import UpdateProduct from "./components/products/UpdateProduct";
-import UserList from "./components/users/UserList";
-import UserForm from "./components/users/UserForm";
+import Navbar from "./Components/common/Navbar.jsx";
+import Footer from "./Components/common/Footer.jsx";
+import HomePage from "./pages/HomePage.jsx";
+import NotFoundPage from "./pages/NotFoundPage.jsx";
+import LoginPage from "./Components/auth/LoginPage.jsx";
+import SignupPage from "./Components/auth/SignupPage.jsx";
+import Dashboard from "./Components/admin/Dashboard.jsx";
+import ProductList from "./Components/products/ProductList.jsx";
+import AddProduct from "./Components/products/AddProduct.jsx";
+import UpdateProduct from "./Components/products/UpdateProduct.jsx";
+import UserList from "./Components/users/UserList.jsx";
+import UserForm from "./Components/users/UserForm.jsx";
 
 function App() {
   return (
